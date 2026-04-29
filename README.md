@@ -50,7 +50,7 @@ flowchart TD
     
     WorkerPush -->|7. Send Push| APNS
     APNS -.-> Client
-
+```mermaid
 
 Scalable Notification System
 1. System Overview
@@ -172,4 +172,4 @@ Tradeoff: Achieving true "Exactly-Once" in distributed systems is extremely slow
     SES -.-> Client
     
     PrefCache -.->|Sync| DB_SQL
-```mermaid
+
